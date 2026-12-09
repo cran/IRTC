@@ -1,8 +1,8 @@
 Package: IRTC
 Type: Package
 Title: Marginal Maximum Likelihood Estimation for Item Response Models
-Version: 1.1.1
-Date: 2026-07-17
+Version: 1.1.2
+Date: 2026-12-09
 Authors@R: c(
     person("Kunxiang", "Ma", role = c("aut", "cre"),
            email = "makunxiang@weiandata.com"),
@@ -35,9 +35,9 @@ Suggests: testthat (>= 3.0.0), mvtnorm, sfsmisc, readxl, writexl,
 LinkingTo: Rcpp, RcppArmadillo
 Encoding: UTF-8
 NeedsCompilation: yes
-Packaged: 2026-07-17 09:53:17 UTC; makunxiang
+Packaged: 2026-12-09 10:21:47 UTC; makunxiang
 Author: Kunxiang Ma [aut, cre],
   WEIAN DATA TECH (Beijing) Co., Ltd. [cph, fnd]
 Maintainer: Kunxiang Ma <makunxiang@weiandata.com>
 Repository: CRAN
-Date/Publication: 2026-07-24 10:30:22 UTC
+Date/Publication: 2026-12-09 12:50:02 UTC
